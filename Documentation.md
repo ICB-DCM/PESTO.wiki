@@ -1,5 +1,3 @@
-# PESTO documentation
-
 PESTO documentation is created from in-source comments and separate Markdown files using [mtoc++](http://www.ians.uni-stuttgart.de/MoRePaS/software/mtocpp/docs/index.html) and [Doxygen](http://www.doxygen.org/).
 
 ## Creating / updating the documentation
@@ -13,6 +11,7 @@ For proper automatic generation of the documentation, in-source comments must ad
 * Multiple line breaks within comments begin a new paragraph in the documentation
 * Be careful with `:` and `*` within comments, especially within function parameter documentation (see below)
 * If in doubt: check the pdf output
+* Check for `MatlabDocMaker finished with warnings!`, significant parts of the documentation might not have been generated
 
 ### Matlab functions
 Comment-template for Matlab functions:
@@ -54,3 +53,4 @@ Notes:
 * `[...]` are just placeholders, square brackets mark text to be replaced in this template
 * If the class has non-empty structs as property defaults, description of the fields has to be written above the property definition. No comments are allowed within the struct (although allowed by matlab). 
 * Do not write default property values in the comments, they will be automatically included by mtoc++/Doxygen
+* Do not use `%%` comments within the class body for structuring, they will be considered to be descriptions of the following class member. If you really need comments for structuring, use HTML type comments such as `% <!-- General options -->`
