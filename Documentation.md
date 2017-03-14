@@ -9,6 +9,7 @@ For proper automatic generation of the documentation, in-source comments must ad
 ### General points
 * Single line breaks within comments are translated to spaces in the documentation
 * Multiple line breaks within comments begin a new paragraph in the documentation
+* `*` can be used to create bullet points
 * Be careful with `:` and `*` within comments, especially within function parameter documentation (see below)
 * If in doubt: check the pdf output
 * Check for `MatlabDocMaker finished with warnings!`, significant parts of the documentation might not have been generated
