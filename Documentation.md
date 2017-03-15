@@ -1,5 +1,7 @@
 PESTO documentation is created from in-source comments and separate Markdown files using [mtoc++](http://www.ians.uni-stuttgart.de/MoRePaS/software/mtocpp/docs/index.html) and [Doxygen](http://www.doxygen.org/).
 
+More detailed information is [available](http://wwwmath.uni-muenster.de/u/martin.drohmann/mtocpp/classexamples_1_1_class.html).
+
 ## Creating / updating the documentation
 The documentation is (re)created by running `MatlabDocMaker.create`, which will place the resulting pdf document in `/tools`.
 
