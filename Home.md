@@ -15,6 +15,8 @@ These functions are demonstrated in several systems biology examples included in
 
 PESTO has been used in a number of computational biology research projects:
 
+* Fröhlich, F.; Theis, F. J.; Rädler, J. O. & Hasenauer, J. Parameter estimation for dynamical systems with discrete events and logical operations. _Bioinf._, 2016
+
 * Fröhlich, F.; Kaltenbacher, B.; Theis, F. J. & Hasenauer, J. Scalable parameter estimation for genome-scale biochemical reaction networks, _PLoS Comput. Biol._, 2017, 13, 1-18
 
 * Hross, S.; Fiedler, A.; Theis, F. J. & Hasenauer, J. Findeisen, R.; Bullinger, E.; Balsa-Canto, E. & Bernaerts, K. (Eds.) Quantitative comparison of competing PDE models for Pom1p dynamics in fission yeast, _Proceedings 6th IFAC Conference on Foundations of Systems Biology in Engineering_, 2016, 49, 264-269 
